@@ -1,0 +1,47 @@
+* {box-sizing:border-box}
+:root {font:100%/1.4 "Helvetica Neue",Arial,sans-serif;color:#090b10;--blue:#073eff}
+body {margin:auto;width:min(94%,1470px)}
+header,nav,.controls,label,figcaption,.brand {display:flex;align-items:center}
+header {justify-content:space-between;gap:.9rem;padding:1rem 0;border-bottom:1.5px solid}
+nav,.controls {gap:clamp(1.25rem,3vw,3rem);font-size:clamp(1rem,1.45vw,1.3rem)}
+a {color:inherit;text-underline-offset:.22em}
+header a {text-decoration:none}
+a:hover {color:var(--blue);text-decoration:underline}
+.brand {font-size:clamp(1.4rem,2.3vw,2.2rem);font-weight:700;gap:.5em;letter-spacing:-.05em}
+i {width:.73em;height:.8em;transform:skew(-25deg);border-inline:.25em solid var(--blue);margin-left:.2em}
+h1,h2,p {margin:0}
+h1,h2 {letter-spacing:-.05em;line-height:1.08}
+h1 {font-size:clamp(2.4rem,4.3vw,4.2rem);margin:2rem 0 .45rem}
+h2 {font-size:clamp(1.8rem,2.65vw,2.5rem);margin:2rem 0 1rem}
+p {font-size:clamp(1.1rem,1.8vw,1.65rem);letter-spacing:-.02em}
+.controls {flex-wrap:wrap;margin:1.4rem 0}
+label {gap:.8em;font-size:clamp(1rem,1.35vw,1.2rem);font-weight:600}
+select,input {font:inherit;font-weight:400;color:inherit;padding:.44em .75em;background:white;border:1px solid #778399;border-radius:4px}
+select {min-width:10em}
+input {width:7em}
+figure {margin:1rem 0}
+canvas {display:block;width:100%;height:clamp(260px,24vw,380px)}
+figcaption {gap:2rem;margin-top:1rem;flex-wrap:wrap}
+figcaption span:before {content:'';display:inline-block;width:2em;height:3px;background:var(--color);vertical-align:middle;margin-right:.5em}
+table {width:100%;font-size:clamp(1rem,1.4vw,1.25rem);border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}
+th,td {padding:.5em .48em;border-bottom:1px solid #bcc5cf}
+th:first-child {text-align:left}
+thead th,tbody tr:last-child>* {border-color:#121821}
+.selected {background:#eff4ff}
+#detail {margin-top:1.4rem;font-size:clamp(1.1rem,1.55vw,1.38rem)}
+footer {margin:1rem 0 2.5rem;font-size:.96rem;color:#46536c}
+@media(max-width:820px){
+  body {width:91%}
+  header {flex-wrap:wrap}
+  .controls,label {gap:.7rem}
+  label {width:100%;justify-content:space-between}
+  figcaption {font-size:.9rem;gap:.85rem}
+  figcaption span:before {width:1.2em}
+  thead {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  tbody,table,tr,th {display:block}
+  td {display:flex;justify-content:space-between}
+  td:before {content:attr(data-label)}
+  tbody th {font-size:1.2rem}
+  tbody tr:last-child>* {border-color:#bcc5cf}
+  tr {margin-bottom:1rem;border-top:1px solid #121821}
+}
