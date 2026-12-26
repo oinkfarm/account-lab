@@ -21,4 +21,4 @@ Changing the multiplier recalculates each marked balance and the drawdown path. 
 
 Run `node --test model.test.mjs` with Node 22, then serve the directory with `python3 -m http.server 8080 --bind 127.0.0.1`. Visit http://127.0.0.1:8080/.
 
-[Michael Celary](https://michael-celary.lemonycustard6.chatgpt.site/) · [Execution Lab](https://oinkfarm.github.io/execution-lab/)
+[Michael Celary](https://research.celary.eu/) · [Execution Lab](https://oinkfarm.github.io/execution-lab/)
